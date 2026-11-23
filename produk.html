@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Produk Kopi Bangsa - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
     <script src="js/nav.js" defer></script>
   </head>
   <body>
@@ -30,29 +30,23 @@
     <main id="konten" class="page">
       <h1>Produk Kopi Bangsa</h1>
       <p>Pilih produk sesuai kebutuhan seduh harian, kantor, atau hadiah.</p>
-      <section class="product-section" aria-labelledby="produk-title">
+      <section class="catalog-section product-section" aria-labelledby="produk-title">
         <div class="section-heading">
           <p class="eyebrow">Katalog</p>
           <h2 id="produk-title">Produk Unggulan UMKM</h2>
-          <p id="produk-status" class="produk-status" aria-live="polite">Produk belum dimuat.</p>
+          <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+          <p id="produk-ringkasan" class="catalog-meta">Menunggu data produk.</p>
+          <p id="produk-unggulan" class="catalog-featured">Produk unggulan akan muncul setelah data dimuat.</p>
         </div>
-        <div class="filter-bar" role="group" aria-label="Filter kategori produk">
-          <button type="button" class="filter-button is-active" data-filter="Semua" aria-pressed="true">Semua</button>
-          <button type="button" class="filter-button" data-filter="Kopi" aria-pressed="false">Kopi</button>
-          <button type="button" class="filter-button" data-filter="Makanan" aria-pressed="false">Makanan</button>
-          <button type="button" class="filter-button" data-filter="Bundling" aria-pressed="false">Bundling</button>
-          <button type="button" class="filter-button" data-filter="Aksesori" aria-pressed="false">Aksesori</button>
+        <div class="filter-group" role="group" aria-label="Filter kategori produk">
+          <button type="button" class="filter-btn is-active" data-filter="Semua">Semua</button>
+          <button type="button" class="filter-btn" data-filter="Kopi">Kopi</button>
+          <button type="button" class="filter-btn" data-filter="Bundling">Bundling</button>
+          <button type="button" class="filter-btn" data-filter="Makanan">Makanan</button>
+          <button type="button" class="filter-btn" data-filter="Aksesori">Aksesori</button>
         </div>
-        <div class="filter-bar" role="group" aria-label="Filter stok produk">
-          <button type="button" class="filter-button is-active" data-stock-filter="Semua" aria-pressed="true">Semua stok</button>
-          <button type="button" class="filter-button" data-stock-filter="Tersedia" aria-pressed="false">Tersedia</button>
-          <button type="button" class="filter-button" data-stock-filter="Stok terbatas" aria-pressed="false">Stok terbatas</button>
-          <button type="button" class="filter-button" data-stock-filter="Habis" aria-pressed="false">Habis</button>
-        </div>
-        <p id="produk-filter-summary" aria-live="polite">Kategori Semua menampilkan 4 produk dari 4 total produk.</p>
-        <div id="produk-grid" class="product-grid" aria-live="polite"></div>
-        <p id="produk-unggulan">Produk unggulan akan ditentukan melalui JavaScript.</p>
-        <p id="ringkasan-kategori">Ringkasan kategori akan dibuat melalui JavaScript.</p>
+
+        <div id="produk-dinamis" class="js-product-grid product-grid"></div>
       </section>
       <section aria-labelledby="kategori-title">
         <h2 id="kategori-title">Kategori Produk</h2>

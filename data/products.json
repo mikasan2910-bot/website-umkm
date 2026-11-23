@@ -1,0 +1,49 @@
+[
+  {
+    "id": "arabika-gayo",
+    "name": "Arabika Gayo",
+    "category": "Kopi",
+    "price": 85000,
+    "stock": 12,
+    "featured": true,
+    "description": "Aroma floral dan rasa seimbang."
+  },
+  {
+    "id": "robusta-temanggung",
+    "name": "Robusta Temanggung",
+    "category": "Kopi",
+    "price": 65000,
+    "stock": 4,
+    "featured": false,
+    "description": "Body kuat dengan sentuhan cokelat."
+  },
+  {
+    "id": "paket-seduh",
+    "name": "Paket Seduh",
+    "category": "Bundling",
+    "price": 125000,
+    "stock": 0,
+    "featured": true,
+    "description": "Paket kopi dan alat seduh rumahan.",
+    "discountPercent": 10
+  },
+  {
+    "id": "kopi-lereng-pekalongan",
+    "name": "Kopi Lereng Pekalongan",
+    "category": "Kopi",
+    "price": 32000,
+    "stock": 8,
+    "featured": false,
+    "description": "Kopi lokal untuk seduhan harian."
+  },
+  {
+    "id": "roti-kopi-gula-aren",
+    "name": "Roti Kopi Gula Aren",
+    "category": "Makanan",
+    "price": 18000,
+    "stock": 6,
+    "featured": false,
+    "description": "Roti lembut dengan aroma kopi dan isian gula aren.",
+    "image": "assets/images/roti-kopi-gula-aren.jpg"
+  }
+]
