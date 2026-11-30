@@ -3,99 +3,435 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Produk Kopi Bangsa - Website UMKM</title>
+    <title>Produk Lengkap Kopi Bangsa - Website UMKM</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <script type="module" src="js/catalog-api.js"></script>
-    <script src="js/nav.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    <header class="site-header">
-      <nav class="nav" aria-label="Navigasi utama">
-        <a class="brand" href="index.html">Kopi Bangsa</a>
-        <button class="nav-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Buka menu navigasi">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul class="nav-links" id="site-menu">
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a aria-current="page" href="produk.html">Produk</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg bg-body-tertiary border-bottom"
+        aria-label="Navigasi utama"
+      >
+        <div class="container-fluid px-lg-4">
+          <a class="navbar-brand fw-bold" href="index.html">Kopi Bangsa</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarKopiBangsa"
+            aria-controls="navbarKopiBangsa"
+            aria-expanded="false"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarKopiBangsa">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="tentang.html">Tentang Kami</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="produk.html"
+                >
+                  Produk
+                </a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#produk-title"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Kategori
+                </a>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#produk-title"
+                      data-nav-filter="Semua"
+                    >
+                      Semua Produk (13)
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#produk-title"
+                      data-nav-filter="Minuman"
+                    >
+                      Minuman Siap Minum
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#produk-title"
+                      data-nav-filter="Kopi"
+                    >
+                      Kopi Biji &amp; Bubuk
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#produk-title"
+                      data-nav-filter="Makanan"
+                    >
+                      Makanan &amp; Bakery
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#produk-title"
+                      data-nav-filter="Bundling"
+                    >
+                      Paket Bundling
+                    </a>
+                  </li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#produk-title"
+                      data-nav-filter="Aksesori"
+                    >
+                      Aksesori Seduh
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeri.html">Galeri</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="kontak.html">Kontak</a>
+              </li>
+            </ul>
+            <form id="nav-search-form" class="d-flex" role="search">
+              <input
+                id="nav-search-input"
+                class="form-control me-2"
+                type="search"
+                placeholder="Cari es kopi, roti, gayo..."
+                aria-label="Cari produk"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Cari
+              </button>
+            </form>
+          </div>
+        </div>
       </nav>
     </header>
-    <main id="konten" class="page">
-      <h1>Produk Kopi Bangsa</h1>
-      <p>Pilih produk sesuai kebutuhan seduh harian, kantor, atau hadiah.</p>
-      <section class="catalog-section product-section" aria-labelledby="produk-title">
-        <div class="section-heading">
-          <p class="eyebrow">Katalog</p>
-          <h2 id="produk-title">Produk Unggulan UMKM</h2>
-          <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
-          <p id="produk-ringkasan" class="catalog-meta">Menunggu data produk.</p>
-          <p id="produk-unggulan" class="catalog-featured">Produk unggulan akan muncul setelah data dimuat.</p>
+
+    <main id="konten" class="page container py-5">
+      <section class="row align-items-center g-4 mb-5">
+        <div class="col-md-7">
+          <p class="eyebrow text-uppercase fw-semibold mb-1">
+            Katalog Lengkap UMKM
+          </p>
+          <h1 class="display-6 fw-bold">Semua Produk Kopi Bangsa</h1>
+          <p class="lead text-body-secondary mb-0">
+            Mulai dari es kopi susu siap minum, cold brew botol, kopi bubuk
+            &amp; biji sangrai Nusantara, roti kopi hangat, paket bundling,
+            hingga alat seduh manual.
+          </p>
         </div>
-        <div class="filter-group" role="group" aria-label="Filter kategori produk">
-          <button type="button" class="filter-btn is-active" data-filter="Semua">Semua</button>
-          <button type="button" class="filter-btn" data-filter="Kopi">Kopi</button>
-          <button type="button" class="filter-btn" data-filter="Bundling">Bundling</button>
-          <button type="button" class="filter-btn" data-filter="Makanan">Makanan</button>
-          <button type="button" class="filter-btn" data-filter="Aksesori">Aksesori</button>
+        <div class="col-md-5">
+          <div class="p-4 rounded-4 bg-white border shadow-sm">
+            <span class="badge text-bg-success mb-2"
+              >Sangrai Segar &amp; Siap Minum</span
+            >
+            <h2 class="h5 fw-bold mb-1">13 Produk Lengkap Tersedia</h2>
+            <p class="mb-0 small text-body-secondary">
+              Pilih gilingan biji utuh, halus (tubruk), atau medium (V60) untuk
+              varian kopi kemasan tanpa biaya tambahan.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="catalog-section product-section mb-5"
+        aria-labelledby="produk-title"
+      >
+        <div class="section-heading mb-3">
+          <p class="eyebrow text-uppercase fw-semibold mb-1">
+            Katalog Interaktif
+          </p>
+          <h2 id="produk-title" class="h3 fw-bold">
+            Daftar Produk Kopi Bangsa
+          </h2>
+          <p id="catalog-status" class="catalog-status" aria-live="polite">
+            Produk belum dimuat.
+          </p>
+          <p
+            id="produk-ringkasan"
+            class="catalog-meta text-body-secondary mb-1"
+          >
+            Menunggu data produk.
+          </p>
+          <p id="produk-unggulan" class="catalog-featured small fw-medium">
+            Produk unggulan akan muncul setelah data dimuat.
+          </p>
+        </div>
+        <div
+          class="filter-group d-flex flex-wrap gap-2 mb-4"
+          role="group"
+          aria-label="Filter kategori produk"
+        >
+          <button
+            type="button"
+            class="filter-btn is-active"
+            data-filter="Semua"
+          >
+            Semua
+          </button>
+          <button type="button" class="filter-btn" data-filter="Minuman">
+            Minuman
+          </button>
+          <button type="button" class="filter-btn" data-filter="Kopi">
+            Kopi
+          </button>
+          <button type="button" class="filter-btn" data-filter="Makanan">
+            Makanan
+          </button>
+          <button type="button" class="filter-btn" data-filter="Bundling">
+            Bundling
+          </button>
+          <button type="button" class="filter-btn" data-filter="Aksesori">
+            Aksesori
+          </button>
         </div>
 
-        <div id="produk-dinamis" class="js-product-grid product-grid"></div>
+        <div id="produk-dinamis" class="js-product-grid row g-4"></div>
       </section>
-      <section aria-labelledby="kategori-title">
-        <h2 id="kategori-title">Kategori Produk</h2>
-        <ul>
-          <li>Paket seduh rumahan</li>
-          <li>Paket kantor mingguan</li>
-          <li>Paket tester untuk pelanggan baru</li>
-        </ul>
-      </section>
-      <section aria-labelledby="harga-title">
-        <h2 id="harga-title">Daftar Harga</h2>
-        <div class="table-scroll" role="region" aria-labelledby="daftar-harga-caption" tabindex="0">
-          <table>
-          <caption id="daftar-harga-caption">Daftar harga produk Kopi Bangsa</caption>
-          <thead>
-            <tr>
-              <th scope="col">Produk</th>
-              <th scope="col">Ukuran</th>
-              <th scope="col">Harga</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Kopi Tubruk Signature</th>
-              <td>250 gram</td>
-              <td>Rp45.000</td>
-            </tr>
-            <tr>
-              <th scope="row">Cold Brew Aren</th>
-              <td>Botol 250 ml</td>
-              <td>Rp22.000</td>
-            </tr>
-            <tr>
-              <th scope="row">Kopi Lereng Pekalongan</th>
-              <td>250 gram</td>
-              <td>Rp32.000</td>
-            </tr>
-            <tr>
-              <th scope="row">Roti Kopi Gula Aren</th>
-              <td>1 buah</td>
-              <td>Rp18.000</td>
-            </tr>
-          </tbody>
+
+      <section class="my-5" aria-labelledby="harga-title">
+        <h2 id="harga-title" class="h3 fw-bold mb-3">
+          Ringkasan Daftar Harga Lengkap
+        </h2>
+        <div
+          class="table-scroll table-responsive"
+          role="region"
+          aria-labelledby="daftar-harga-caption"
+          tabindex="0"
+        >
+          <table class="table table-striped align-middle">
+            <caption id="daftar-harga-caption">
+              Daftar harga resmi seluruh menu minuman, kopi, makanan, bundling,
+              dan aksesori Kopi Bangsa
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Produk</th>
+                <th scope="col">Kategori</th>
+                <th scope="col">Ukuran / Kemasan</th>
+                <th scope="col">Harga</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Es Kopi Susu Gula Jawa</th>
+                <td>Minuman Siap Minum</td>
+                <td>Cup / Botol 250 ml</td>
+                <td>Rp20.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Cold Brew Aren</th>
+                <td>Minuman Siap Minum</td>
+                <td>Botol Kaca 250 ml</td>
+                <td>Rp22.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Es Kopi Pandan Gula Aren</th>
+                <td>Minuman Siap Minum</td>
+                <td>Cup / Botol 250 ml</td>
+                <td>Rp23.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Kopi Tubruk Signature</th>
+                <td>Kopi Biji / Bubuk</td>
+                <td>250 gram</td>
+                <td>Rp45.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Kopi Lereng Pekalongan</th>
+                <td>Kopi Biji / Bubuk</td>
+                <td>250 gram</td>
+                <td>Rp32.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Arabika Gayo</th>
+                <td>Kopi Biji / Bubuk</td>
+                <td>250 gram</td>
+                <td>Rp85.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Robusta Temanggung</th>
+                <td>Kopi Biji / Bubuk</td>
+                <td>250 gram</td>
+                <td>Rp65.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Roti Kopi Gula Aren</th>
+                <td>Makanan &amp; Bakery</td>
+                <td>1 buah (hangat)</td>
+                <td>Rp18.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Brownies Panggang Espresso</th>
+                <td>Makanan &amp; Bakery</td>
+                <td>1 potong (10x10 cm)</td>
+                <td>Rp24.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Paket Seduh Rumahan</th>
+                <td>Bundling</td>
+                <td>Kopi 250g + V60 + Filter</td>
+                <td>Rp125.000 (Diskon 10%)</td>
+              </tr>
+              <tr>
+                <th scope="row">Paket Kantor &amp; Nongkrong</th>
+                <td>Bundling</td>
+                <td>1L Es Kopi Susu + 5 Roti Kopi</td>
+                <td>Rp145.000 (Diskon 12%)</td>
+              </tr>
+              <tr>
+                <th scope="row">Paket Tester Pelanggan Baru</th>
+                <td>Bundling</td>
+                <td>3 varian x 100 gram</td>
+                <td>Rp55.000</td>
+              </tr>
+              <tr>
+                <th scope="row">V60 Dripper &amp; Kertas Saring</th>
+                <td>Aksesori Seduh</td>
+                <td>1 Dripper + 40 Filter</td>
+                <td>Rp48.000</td>
+              </tr>
+            </tbody>
           </table>
         </div>
       </section>
+
+      <section class="my-5" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="h3 fw-bold mb-3">
+          FAQ Produk &amp; Pemesanan
+        </h2>
+        <div class="accordion" id="faqProduk">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-pesan"
+                aria-expanded="true"
+                aria-controls="faq-pesan"
+              >
+                Bagaimana cara memesan produk Kopi Bangsa?
+              </button>
+            </h3>
+            <div
+              id="faq-pesan"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#faqProduk"
+            >
+              <div class="accordion-body">
+                Klik tombol <strong>Pesan Produk</strong> pada kartu katalog
+                untuk menuju halaman kontak atau WhatsApp. Admin akan
+                mengonfirmasi stok, tingkat gilingan kopi, dan ongkos kirim.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-gilingan"
+                aria-expanded="false"
+                aria-controls="faq-gilingan"
+              >
+                Apakah bisa memilih tingkat gilingan biji kopi?
+              </button>
+            </h3>
+            <div
+              id="faq-gilingan"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqProduk"
+            >
+              <div class="accordion-body">
+                Bisa. Kamu dapat memilih
+                <strong>Biji Utuh (Whole Bean)</strong>,
+                <strong>Giling Halus</strong> untuk kopi tubruk/mokapot, atau
+                <strong>Giling Medium</strong> untuk V60 dan French Press.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-pengiriman"
+                aria-expanded="false"
+                aria-controls="faq-pengiriman"
+              >
+                Bagaimana pengiriman untuk Es Kopi Susu dan Roti Kopi?
+              </button>
+            </h3>
+            <div
+              id="faq-pengiriman"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqProduk"
+            >
+              <div class="accordion-body">
+                Untuk area Kota dan Kabupaten Pekalongan dikirim lewat kurir
+                instan agar es kopi tetap dingin dan roti tetap hangat. Untuk
+                luar kota tersedia pengiriman biji/bubuk kopi kemasan serta
+                paket seduh ke seluruh Indonesia.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
+
     <footer class="site-footer">
-      <p>&copy; 2026 Kopi Bangsa. Data pada halaman ini bersifat dummy.</p>
+      <p>
+        &copy; 2026 Kopi Bangsa Pekalongan. Menghadirkan Kopi Lokal Terbaik
+        untuk Indonesia.
+      </p>
     </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </body>
 </html>

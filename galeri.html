@@ -3,58 +3,388 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Galeri Kopi Bangsa - Website UMKM</title>
+    <title>Galeri Foto - Kopi Bangsa Pekalongan</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/nav.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    <header class="site-header">
-      <nav class="nav" aria-label="Navigasi utama">
-        <a class="brand" href="index.html">Kopi Bangsa</a>
-        <button class="nav-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Buka menu navigasi">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul class="nav-links" id="site-menu">
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a href="produk.html">Produk</a></li>
-          <li><a aria-current="page" href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg bg-body-tertiary border-bottom"
+        aria-label="Navigasi utama"
+      >
+        <div class="container-fluid px-lg-4">
+          <a class="navbar-brand fw-bold" href="index.html">Kopi Bangsa</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarKopiBangsa"
+            aria-controls="navbarKopiBangsa"
+            aria-expanded="false"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarKopiBangsa">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="tentang.html">Tentang Kami</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="produk.html">Produk</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="galeri.html"
+                >
+                  Galeri
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="kontak.html">Kontak</a>
+              </li>
+            </ul>
+            <a href="kontak.html" class="btn btn-outline-success">
+              <i class="bi bi-geo-alt me-1" aria-hidden="true"></i> Kunjungi
+              Kedai
+            </a>
+          </div>
+        </div>
       </nav>
     </header>
-    <main id="konten" class="page">
-      <h1>Galeri Kopi Bangsa</h1>
-      <section aria-labelledby="media-title">
-        <h2 id="media-title">Media Usaha</h2>
-        <div class="gallery-grid">
-          <figure class="media-card">
-            <img src="assets/images/etalase-kopi.svg" width="640" height="360" loading="lazy" alt="Etalase Kopi Bangsa berisi kemasan kopi lokal" />
-            <figcaption>Etalase produk membantu pelanggan mengenali pilihan kopi.</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img src="assets/images/proses-seduh.svg" width="640" height="360" loading="lazy" alt="Barista menuang air panas ke dripper kopi" />
-            <figcaption>Proses seduh manual menjadi bagian dari cerita produk.</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img src="assets/images/produk-kopi-640.svg" srcset="assets/images/produk-kopi-640.svg 640w, assets/images/produk-kopi-960.svg 960w" sizes="(min-width: 60rem) 27.375rem, (min-width: 42rem) calc(50vw - 3.625rem), calc(100vw - 4.125rem)" width="640" height="360" loading="lazy" alt="Kemasan Kopi Lereng Pekalongan berwarna hijau di samping cangkir seduh" />
-            <figcaption>Kopi Lereng Pekalongan, 250 gram, Rp32.000. Ilustrasi kemasan ini dibuat sendiri untuk pembelajaran.</figcaption>
-          </figure>
+
+    <main id="konten" class="page container py-5">
+      <section class="row align-items-center g-4 mb-4">
+        <div class="col-md-8">
+          <p class="eyebrow mb-1">Dokumentasi Visual</p>
+          <h1 class="display-6 fw-bold">Galeri Kopi Bangsa</h1>
+          <p class="lead text-body-secondary mb-0">
+            Intip suasana hangat kedai kami di Pekalongan, proses sangrai biji
+            kopi pilihan, hingga sajian es kopi dan roti kopi segar setiap hari.
+          </p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <span class="badge text-bg-success fs-6 px-3 py-2">
+            <i class="bi bi-camera me-1" aria-hidden="true"></i> Klik Foto untuk
+            Perbesar
+          </span>
         </div>
       </section>
-      <section aria-labelledby="audio-title">
-        <h2 id="audio-title">Nada Penanda Kedai</h2>
-        <p id="audio-note">Dengarkan nada dua ketukan yang digunakan sebagai penanda suasana kedai.</p>
-        <audio controls aria-describedby="audio-note" src="assets/audio/penanda-kedai.wav">
-          Browser Anda tidak mendukung pemutar audio.
-        </audio>
+
+      <div
+        class="filter-group d-flex flex-wrap gap-2 mb-4"
+        role="group"
+        aria-label="Filter kategori galeri"
+      >
+        <button
+          type="button"
+          class="filter-btn is-active"
+          data-gallery-filter="Semua"
+        >
+          Semua Foto
+        </button>
+        <button type="button" class="filter-btn" data-gallery-filter="Kedai">
+          Suasana Kedai
+        </button>
+        <button type="button" class="filter-btn" data-gallery-filter="Proses">
+          Sangrai &amp; Seduh
+        </button>
+        <button type="button" class="filter-btn" data-gallery-filter="Menu">
+          Sajian Menu
+        </button>
+      </div>
+
+      <section class="row g-4" aria-label="Daftar foto galeri Kopi Bangsa">
+        <div class="col-md-6 col-lg-4 gallery-item" data-category="Kedai">
+          <article class="card product-card h-100 shadow-sm">
+            <img
+              src="assets/images/galeri-suasana-kedai.jpg"
+              class="card-img-top product-card-image"
+              alt="Suasana pelanggan belajar dan berdiskusi di kedai Kopi Bangsa"
+            />
+            <div class="card-body d-flex flex-column gap-2">
+              <span class="badge text-bg-success align-self-start"
+                >Suasana Kedai</span
+              >
+              <h2 class="h5 fw-bold mb-0">Sudut Belajar &amp; Diskusi</h2>
+              <p class="small text-body-secondary mb-2">
+                Ruang duduk nyaman bernuansa kayu dan tanaman hijau yang menjadi
+                favorit mahasiswa dan pekerja lepas di Pekalongan.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm mt-auto"
+                data-bs-toggle="modal"
+                data-bs-target="#galeriModal"
+                data-img="assets/images/galeri-suasana-kedai.jpg"
+                data-title="Sudut Belajar & Diskusi Kopi Bangsa"
+                data-desc="Suasana sore hari di kedai Kopi Bangsa Pekalongan yang dilengkapi Wi-Fi cepat, colokan di setiap meja, dan alunan musik akustik."
+              >
+                <i class="bi bi-zoom-in me-1" aria-hidden="true"></i> Lihat
+                Detail
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 gallery-item" data-category="Proses">
+          <article class="card product-card h-100 shadow-sm">
+            <img
+              src="assets/images/tentang-roastery.jpg"
+              class="card-img-top product-card-image"
+              alt="Roaster memeriksa biji kopi hasil sangrai"
+            />
+            <div class="card-body d-flex flex-column gap-2">
+              <span class="badge text-bg-warning align-self-start"
+                >Sangrai &amp; Seduh</span
+              >
+              <h2 class="h5 fw-bold mb-0">Quality Control Sangrai</h2>
+              <p class="small text-body-secondary mb-2">
+                Pemeriksaan tingkat kematangan biji kopi di cooling tray sesaat
+                setelah proses roasting selesai.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm mt-auto"
+                data-bs-toggle="modal"
+                data-bs-target="#galeriModal"
+                data-img="assets/images/tentang-roastery.jpg"
+                data-title="Quality Control Sangrai Biji Kopi"
+                data-desc="Setiap batch biji kopi dari Petungkriyono dan Gayo didinginkan cepat dan disortir ulang untuk menjamin aroma optimal."
+              >
+                <i class="bi bi-zoom-in me-1" aria-hidden="true"></i> Lihat
+                Detail
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 gallery-item" data-category="Proses">
+          <article class="card product-card h-100 shadow-sm">
+            <img
+              src="assets/images/galeri-barista-seduh.jpg"
+              class="card-img-top product-card-image"
+              alt="Barista menyeduh V60 dengan ketel leher angsa"
+            />
+            <div class="card-body d-flex flex-column gap-2">
+              <span class="badge text-bg-warning align-self-start"
+                >Sangrai &amp; Seduh</span
+              >
+              <h2 class="h5 fw-bold mb-0">Seduhan Manual V60</h2>
+              <p class="small text-body-secondary mb-2">
+                Teknik penuangan presisi dengan ketel leher angsa untuk
+                mengekstrak aroma floral dan manis alami kopi Nusantara.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm mt-auto"
+                data-bs-toggle="modal"
+                data-bs-target="#galeriModal"
+                data-img="assets/images/galeri-barista-seduh.jpg"
+                data-title="Seduhan Manual V60 Pagi Hari"
+                data-desc="Barista kami menyeduh kopi dengan suhu air terukur 91°C agar karakter rasa tiap daerah tampil jernih."
+              >
+                <i class="bi bi-zoom-in me-1" aria-hidden="true"></i> Lihat
+                Detail
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 gallery-item" data-category="Menu">
+          <article class="card product-card h-100 shadow-sm">
+            <img
+              src="assets/images/es-kopi-susu.jpg"
+              class="card-img-top product-card-image"
+              alt="Es Kopi Susu Gula Jawa dingin"
+            />
+            <div class="card-body d-flex flex-column gap-2">
+              <span class="badge text-bg-secondary align-self-start"
+                >Sajian Menu</span
+              >
+              <h2 class="h5 fw-bold mb-0">Es Kopi Susu Gula Jawa</h2>
+              <p class="small text-body-secondary mb-2">
+                Menu andalan dengan pusaran susu segar dan gula aren cair yang
+                menyegarkan siang hari di Pekalongan.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm mt-auto"
+                data-bs-toggle="modal"
+                data-bs-target="#galeriModal"
+                data-img="assets/images/es-kopi-susu.jpg"
+                data-title="Es Kopi Susu Gula Jawa"
+                data-desc="Disajikan dingin dengan espresso house blend Kopi Bangsa, susu full cream segar, dan gula aren organik."
+              >
+                <i class="bi bi-zoom-in me-1" aria-hidden="true"></i> Lihat
+                Detail
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 gallery-item" data-category="Menu">
+          <article class="card product-card h-100 shadow-sm">
+            <img
+              src="assets/images/roti-kopi-gula-aren.jpg"
+              class="card-img-top product-card-image"
+              alt="Roti Kopi Gula Aren hangat"
+            />
+            <div class="card-body d-flex flex-column gap-2">
+              <span class="badge text-bg-secondary align-self-start"
+                >Sajian Menu</span
+              >
+              <h2 class="h5 fw-bold mb-0">Roti Kopi Gula Aren Hangat</h2>
+              <p class="small text-body-secondary mb-2">
+                Dipanggang setiap pagi dengan lapisan kopi renyah dan isian gula
+                aren lumer di bagian tengah.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm mt-auto"
+                data-bs-toggle="modal"
+                data-bs-target="#galeriModal"
+                data-img="assets/images/roti-kopi-gula-aren.jpg"
+                data-title="Roti Kopi Gula Aren Hangat"
+                data-desc="Pasangan terbaik untuk segelas es kopi susu atau kopi hitam tubruk tanpa gula."
+              >
+                <i class="bi bi-zoom-in me-1" aria-hidden="true"></i> Lihat
+                Detail
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 gallery-item" data-category="Menu">
+          <article class="card product-card h-100 shadow-sm">
+            <img
+              src="assets/images/paket-seduh-v60.jpg"
+              class="card-img-top product-card-image"
+              alt="Paket Seduh Rumahan Kopi Bangsa"
+            />
+            <div class="card-body d-flex flex-column gap-2">
+              <span class="badge text-bg-secondary align-self-start"
+                >Sajian Menu</span
+              >
+              <h2 class="h5 fw-bold mb-0">Paket Seduh Rumahan V60</h2>
+              <p class="small text-body-secondary mb-2">
+                Perlengkapan seduh kopi manual lengkap untuk menghadirkan
+                suasana kedai Kopi Bangsa di rumahmu.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm mt-auto"
+                data-bs-toggle="modal"
+                data-bs-target="#galeriModal"
+                data-img="assets/images/paket-seduh-v60.jpg"
+                data-title="Paket Seduh Rumahan V60"
+                data-desc="Cocok untuk pemula maupun hadiah teman pecinta kopi, lengkap dengan biji kopi pilihan dan panduan seduh."
+              >
+                <i class="bi bi-zoom-in me-1" aria-hidden="true"></i> Lihat
+                Detail
+              </button>
+            </div>
+          </article>
+        </div>
       </section>
     </main>
+
+    <div
+      class="modal fade"
+      id="galeriModal"
+      tabindex="-1"
+      aria-labelledby="galeriModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4 overflow-hidden">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="galeriModalLabel">
+              Detail Foto
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body p-0">
+            <img
+              id="galeriModalImg"
+              src="assets/images/galeri-suasana-kedai.jpg"
+              alt="Preview galeri"
+              class="w-100"
+              style="max-height: 440px; object-fit: cover"
+            />
+            <div class="p-4">
+              <p id="galeriModalDesc" class="mb-0 text-body-secondary"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <footer class="site-footer">
-      <p>&copy; 2026 Kopi Bangsa. Data pada halaman ini bersifat dummy.</p>
+      <p>
+        &copy; 2026 Kopi Bangsa Pekalongan. Menghadirkan Kopi Lokal Terbaik
+        untuk Indonesia.
+      </p>
     </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const filterButtons = document.querySelectorAll(
+          "[data-gallery-filter]",
+        );
+        const items = document.querySelectorAll(".gallery-item");
+
+        filterButtons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            filterButtons.forEach((b) => b.classList.remove("is-active"));
+            btn.classList.add("is-active");
+            const category = btn.dataset.galleryFilter;
+
+            items.forEach((item) => {
+              const show =
+                category === "Semua" || item.dataset.category === category;
+              item.classList.toggle("d-none", !show);
+            });
+          });
+        });
+
+        const galeriModal = document.getElementById("galeriModal");
+        if (galeriModal) {
+          galeriModal.addEventListener("show.bs.modal", (event) => {
+            const trigger = event.relatedTarget;
+            document.getElementById("galeriModalLabel").textContent =
+              trigger.getAttribute("data-title");
+            const img = document.getElementById("galeriModalImg");
+            img.src = trigger.getAttribute("data-img");
+            img.alt = trigger.getAttribute("data-title");
+            document.getElementById("galeriModalDesc").textContent =
+              trigger.getAttribute("data-desc");
+          });
+        }
+      });
+    </script>
   </body>
 </html>

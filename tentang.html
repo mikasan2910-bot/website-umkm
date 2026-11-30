@@ -3,65 +3,313 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tentang Kopi Bangsa - Website UMKM</title>
+    <title>Tentang Kami - Cerita &amp; Pendiri Kopi Bangsa Pekalongan</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/nav.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    <header class="site-header">
-      <nav class="nav" aria-label="Navigasi utama">
-        <a class="brand" href="index.html">Kopi Bangsa</a>
-        <button class="nav-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Buka menu navigasi">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul class="nav-links" id="site-menu">
-          <li><a href="index.html">Beranda</a></li>
-          <li><a aria-current="page" href="tentang.html">Tentang Kami</a></li>
-          <li><a href="produk.html">Produk</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg bg-body-tertiary border-bottom"
+        aria-label="Navigasi utama"
+      >
+        <div class="container-fluid px-lg-4">
+          <a class="navbar-brand fw-bold" href="index.html">Kopi Bangsa</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarKopiBangsa"
+            aria-controls="navbarKopiBangsa"
+            aria-expanded="false"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarKopiBangsa">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="tentang.html"
+                >
+                  Tentang Kami
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="produk.html">Produk</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeri.html">Galeri</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="kontak.html">Kontak</a>
+              </li>
+            </ul>
+            <a href="produk.html" class="btn btn-outline-success">
+              <i class="bi bi-cup-hot me-1" aria-hidden="true"></i> Jelajahi
+              Produk
+            </a>
+          </div>
+        </div>
       </nav>
     </header>
 
-    <main id="konten" class="page">
-      <section class="story-layout" aria-labelledby="tentang-title">
+    <main id="konten" class="page container py-5">
+      <section class="story-layout mb-5">
         <div class="story-copy">
-          <p class="eyebrow">Cerita Usaha</p>
-          <h1 id="tentang-title">Tentang Kopi Bangsa</h1>
-          <p>Kopi Bangsa adalah UMKM fiktif yang mengolah kopi lokal untuk kebutuhan pembelajaran.</p>
-          <div class="story-meta" aria-label="Informasi singkat usaha">
+          <p class="eyebrow mb-2">Asal-Usul &amp; Identitas Kami</p>
+          <h1 class="display-6 fw-bold mb-3">
+            Lahir dari Lereng Pekalongan, Menyapa Pecinta Kopi Nusantara
+          </h1>
+          <p class="text-body-secondary">
+            <strong>Kopi Bangsa</strong> berasal dari
+            <strong>Kota Pekalongan, Jawa Tengah</strong>, tepatnya berawal dari
+            ruang sangrai kecil di kawasan Kraton yang mengolah biji kopi
+            pilihan dari lereng
+            <strong>Petungkriyono dan Jolotigo, Kabupaten Pekalongan</strong>.
+          </p>
+          <p class="text-body-secondary">
+            Nama <em>"Kopi Bangsa"</em> dipilih sebagai wujud kebanggaan
+            terhadap kekayaan kopi tanah air—memadukan karakter kopi lokal
+            Pekalongan dengan biji legendaris dari Gayo hingga Temanggung dalam
+            harga yang bersahabat bagi mahasiswa, pekerja, dan keluarga.
+          </p>
+          <div class="story-meta mt-4">
             <div class="story-stat">
               <strong>2022</strong>
-              <span>Mulai beroperasi</span>
+              <span class="small text-body-secondary">Tahun Berdiri</span>
             </div>
             <div class="story-stat">
-              <strong>12</strong>
-              <span>Varian utama</span>
+              <strong>15+</strong>
+              <span class="small text-body-secondary">Mitra Petani</span>
+            </div>
+            <div class="story-stat">
+              <strong>13 Menu</strong>
+              <span class="small text-body-secondary">Kopi &amp; Bakery</span>
+            </div>
+            <div class="story-stat">
+              <strong>4.9 / 5</strong>
+              <span class="small text-body-secondary">Rating Pelanggan</span>
             </div>
           </div>
         </div>
+
         <div class="story-visual">
-          <span class="story-badge">Manual brew</span>
-          <img src="assets/images/etalase-kopi.svg" width="640" height="360" loading="lazy" alt="Etalase Kopi Bangsa berisi kemasan kopi lokal" />
+          <span class="story-badge">Roastery Pekalongan</span>
+          <img
+            src="assets/images/tentang-roastery.jpg"
+            alt="Roaster Kopi Bangsa memeriksa biji kopi sangrai segar di Pekalongan"
+            class="rounded-4 shadow-sm"
+          />
+          <p class="small text-body-secondary mt-2 mb-0">
+            Proses penyortiran dan penyangraian biji kopi segar di workshop Kopi
+            Bangsa Pekalongan.
+          </p>
+        </div>
+      </section>
+
+      <section class="mb-5" aria-labelledby="pendiri-title">
+        <div class="p-4 p-md-5 bg-white border rounded-4 shadow-sm">
+          <div class="row align-items-center g-4">
+            <div class="col-md-5">
+              <img
+                src="assets/images/galeri-barista-seduh.jpg"
+                alt="Tim pendiri dan barista Kopi Bangsa sedang menyeduh kopi"
+                class="rounded-4 w-100 shadow-sm"
+              />
+            </div>
+            <div class="col-md-7">
+              <span class="badge text-bg-success mb-2"
+                >Di Balik Layar Kopi Bangsa</span
+              >
+              <h2 id="pendiri-title" class="h3 fw-bold mb-3">
+                Siapa Pendiri Kopi Bangsa?
+              </h2>
+              <p class="text-body-secondary">
+                Kopi Bangsa didirikan pada pertengahan tahun
+                <strong>2022</strong> oleh
+                <strong>Arkan Pratama</strong> (peracik sangrai &amp; kepala
+                barista) bersama <strong>Nadia Larasati</strong> (pengembang
+                produk minuman &amp; bakery), dua pemuda asal Pekalongan yang
+                gemar berkeliling kebun kopi di dataran tinggi
+                Dieng–Petungkriyono.
+              </p>
+              <p class="text-body-secondary">
+                Berawal dari keprihatinan melihat banyaknya biji kopi
+                berkualitas dari Pekalongan yang dijual mentah tanpa merek
+                daerah, mereka mulai menyangrai sendiri dengan mesin kapasitas 3
+                kg, meracik <strong>Es Kopi Susu Gula Jawa</strong> dalam botol
+                kaca, serta menciptakan
+                <strong>Roti Kopi Gula Aren</strong> sebagai teman ngopi.
+              </p>
+              <blockquote
+                class="border-start border-4 border-success ps-3 fst-italic text-dark mb-0"
+              >
+                “Kami ingin siapa pun yang menyeruput Kopi Bangsa merasakan
+                kehangatan tangan petani lokal Pekalongan dan semangat muda
+                Indonesia di setiap tegukannya.”
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-5" aria-labelledby="perjalanan-title">
+        <p class="eyebrow mb-1">Jejak Langkah</p>
+        <h2 id="perjalanan-title" class="h3 fw-bold mb-4">
+          Perjalanan Tumbuh Bersama Pelanggan
+        </h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white border rounded-4 h-100 shadow-sm">
+              <span class="badge text-bg-warning mb-2">2022 • Awal Mula</span>
+              <h3 class="h5 fw-bold">Dapur Sangrai Rumahan</h3>
+              <p class="small text-body-secondary mb-0">
+                Memulai produksi Kopi Tubruk Signature dan Cold Brew Aren secara
+                pre-order untuk teman kampus dan komunitas di Pekalongan.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white border rounded-4 h-100 shadow-sm">
+              <span class="badge text-bg-success mb-2">2023 • Kemitraan</span>
+              <h3 class="h5 fw-bold">Kopi Lereng Pekalongan</h3>
+              <p class="small text-body-secondary mb-0">
+                Menjalin kerja sama langsung dengan kelompok tani kopi
+                Petungkriyono untuk menjaga kualitas petik merah dan harga adil.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white border rounded-4 h-100 shadow-sm">
+              <span class="badge text-bg-warning mb-2"
+                >2024 • Inovasi Menu</span
+              >
+              <h3 class="h5 fw-bold">Lahirnya Roti Kopi Aren</h3>
+              <p class="small text-body-secondary mb-0">
+                Menghadirkan lini bakery segar dan Paket Seduh Rumahan V60 yang
+                dapat dikirim ke berbagai kota di Pulau Jawa.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white border rounded-4 h-100 shadow-sm">
+              <span class="badge text-bg-success mb-2"
+                >2026 • Kedai &amp; Digital</span
+              >
+              <h3 class="h5 fw-bold">Ruang Seduh &amp; Katalog Online</h3>
+              <p class="small text-body-secondary mb-0">
+                Membuka sudut seduh nyaman di Pekalongan dengan layanan
+                pemesanan daring untuk paket harian, kantor, dan oleh-oleh.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
       <section class="value-panel" aria-labelledby="nilai-title">
-        <h2 id="nilai-title">Nilai yang Kami Bawa</h2>
-        <ul class="value-list">
-          <li>Bahan lokal dari petani sekitar.</li>
-          <li>Proses sederhana dan transparan.</li>
-          <li>Pelayanan ramah untuk pelanggan harian.</li>
-        </ul>
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <p class="eyebrow mb-1">Komitmen Kualitas</p>
+            <h2 id="nilai-title" class="h3 fw-bold mb-2">
+              Mengapa Memilih Kopi Bangsa?
+            </h2>
+            <p class="text-body-secondary mb-0">
+              Setiap kemasan dan botol es kopi melewati standar kurasi rasa yang
+              ketat sebelum sampai ke tangan pelanggan.
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="p-3 rounded-3 bg-light border h-100">
+                  <h3 class="h6 fw-bold mb-1">
+                    <i
+                      class="bi bi-check-circle-fill text-success me-1"
+                      aria-hidden="true"
+                    ></i>
+                    Biji Petik Merah Terpilih
+                  </h3>
+                  <p class="small text-body-secondary mb-0">
+                    Disortir manual dari petani mitra agar bebas biji cacat dan
+                    menghasilkan rasa bersih.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 rounded-3 bg-light border h-100">
+                  <h3 class="h6 fw-bold mb-1">
+                    <i
+                      class="bi bi-check-circle-fill text-success me-1"
+                      aria-hidden="true"
+                    ></i>
+                    Harga Jujur untuk Semua
+                  </h3>
+                  <p class="small text-body-secondary mb-0">
+                    Kualitas kopi specialty yang tetap terjangkau untuk pelajar,
+                    mahasiswa, dan pekerja.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 rounded-3 bg-light border h-100">
+                  <h3 class="h6 fw-bold mb-1">
+                    <i
+                      class="bi bi-check-circle-fill text-success me-1"
+                      aria-hidden="true"
+                    ></i>
+                    Gilingan Sesuai Alat Seduh
+                  </h3>
+                  <p class="small text-body-secondary mb-0">
+                    Bisa pesan biji utuh, giling halus tubruk, atau giling
+                    medium untuk V60 dan French Press.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 rounded-3 bg-light border h-100">
+                  <h3 class="h6 fw-bold mb-1">
+                    <i
+                      class="bi bi-check-circle-fill text-success me-1"
+                      aria-hidden="true"
+                    ></i>
+                    Kemasan Aman &amp; Higienis
+                  </h3>
+                  <p class="small text-body-secondary mb-0">
+                    Pouch ber-valve satu arah dan botol tertutup rapat untuk
+                    menjaga kesegaran aroma.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Kopi Bangsa. Data pada halaman ini bersifat dummy.</p>
+      <p>
+        &copy; 2026 Kopi Bangsa Pekalongan. Menghadirkan Kopi Lokal Terbaik
+        untuk Indonesia.
+      </p>
     </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
   </body>
 </html>

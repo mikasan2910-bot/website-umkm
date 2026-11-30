@@ -3,88 +3,283 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kopi Bangsa - Website UMKM</title>
+    <title>Kopi Bangsa - Es Kopi &amp; Roastery UMKM Pekalongan</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    <header class="site-header">
-      <nav class="nav" aria-label="Navigasi utama">
-        <a class="brand" href="index.html">Kopi Bangsa</a>
-        <button class="nav-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Buka menu navigasi">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul class="nav-links" id="site-menu">
-          <li><a aria-current="page" href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a href="produk.html">Produk</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg bg-body-tertiary border-bottom"
+        aria-label="Navigasi utama"
+      >
+        <div class="container-fluid px-lg-4">
+          <a class="navbar-brand fw-bold" href="index.html">Kopi Bangsa</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarKopiBangsa"
+            aria-controls="navbarKopiBangsa"
+            aria-expanded="false"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarKopiBangsa">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="index.html"
+                >
+                  Beranda
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="tentang.html">Tentang Kami</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="produk.html">Produk</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeri.html">Galeri</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="kontak.html">Kontak</a>
+              </li>
+            </ul>
+            <a href="produk.html" class="btn btn-outline-success">
+              <i class="bi bi-cup-straw me-1" aria-hidden="true"></i> Lihat
+              Semua Menu
+            </a>
+          </div>
+        </div>
       </nav>
     </header>
 
-    <main id="konten" class="page">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-content">
-          <p class="eyebrow">UMKM Pekalongan</p>
-          <h1 id="hero-title">Kopi Bangsa</h1>
-          <p>Kopi lokal pilihan untuk teman belajar, bekerja, dan berdiskusi.</p>
-          <button id="promoButton" type="button">Cek promo ngopi hari ini</button>
+    <main id="konten" class="page container py-5">
+      <section class="hero mb-5">
+        <div>
+          <p class="eyebrow mb-2">UMKM ROASTERY &amp; ES KOPI PEKALONGAN</p>
+          <h1 class="fw-bold mb-3">Kopi Bangsa</h1>
+          <p class="mb-4">
+            Segarnya es kopi susu gula jawa siap minum dan biji kopi sangrai
+            segar lereng Pekalongan untuk menemani belajar, bekerja, dan diskusi
+            hangat setiap hari.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#unggulan-es-kopi" class="button">
+              <i class="bi bi-snow2 me-1" aria-hidden="true"></i> Jelajahi Es
+              Kopi Unggulan
+            </a>
+            <a
+              href="kontak.html"
+              class="btn btn-outline-light fw-bold px-3 py-2"
+            >
+              Pesan Sekarang
+            </a>
+          </div>
         </div>
-        <img class="hero-image" src="assets/images/etalase-kopi.svg" width="640" height="360" alt="Etalase Kopi Bangsa berisi kemasan kopi lokal" />
+        <div>
+          <img
+            class="hero-image shadow"
+            src="assets/images/hero-es-kopi.jpg"
+            alt="Es Kopi Susu Gula Jawa dan botol Cold Brew Aren siap minum Kopi Bangsa"
+          />
+        </div>
       </section>
 
-      <section aria-labelledby="produk-title">
-        <h2 id="produk-title">Produk Unggulan</h2>
-        <div class="product-grid">
-          <article class="product-card">
-            <span class="product-badge">Best seller</span>
-            <h3>Kopi Tubruk Signature</h3>
-            <p>Rasa klasik dengan aroma kuat untuk teman memulai hari.</p>
-            <p class="price">Rp18.000</p>
+      <section class="row g-3 mb-5">
+        <div class="col-md-4">
+          <div class="p-4 bg-white border rounded-4 h-100 shadow-sm">
+            <i
+              class="bi bi-droplet-half fs-3 text-success mb-2 d-block"
+              aria-hidden="true"
+            ></i>
+            <h2 class="h5 fw-bold">100% Gula Aren Murni</h2>
+            <p class="small text-body-secondary mb-0">
+              Menggunakan gula aren organik pilihan tanpa pemanis buatan untuk
+              rasa manis legit yang seimbang.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white border rounded-4 h-100 shadow-sm">
+            <i
+              class="bi bi-fire fs-3 text-success mb-2 d-block"
+              aria-hidden="true"
+            ></i>
+            <h2 class="h5 fw-bold">Sangrai Segar Tiap Pekan</h2>
+            <p class="small text-body-secondary mb-0">
+              Biji kopi dari Petungkriyono Pekalongan dan Nusantara disangrai
+              dalam batch kecil agar aromanya selalu segar.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white border rounded-4 h-100 shadow-sm">
+            <i
+              class="bi bi-bag-heart fs-3 text-success mb-2 d-block"
+              aria-hidden="true"
+            ></i>
+            <h2 class="h5 fw-bold">Botol Siap Minum &amp; Bubuk</h2>
+            <p class="small text-body-secondary mb-0">
+              Praktis disimpan di kulkas untuk stok ngopi cepat di kos, kampus,
+              maupun kantor.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="unggulan-es-kopi"
+        class="mb-5"
+        aria-labelledby="unggulan-title"
+      >
+        <div
+          class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4"
+        >
+          <div>
+            <p class="eyebrow mb-1">Favorit Pelanggan</p>
+            <h2 id="unggulan-title" class="h3 fw-bold mb-0">
+              Es Kopi &amp; Minuman Siap Minum Unggulan
+            </h2>
+          </div>
+          <a href="produk.html" class="fw-bold text-decoration-none">
+            Lihat Semua 13 Menu
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <article class="col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-sm">
+              <img
+                src="assets/images/es-kopi-susu.jpg"
+                class="card-img-top product-card-image"
+                alt="Es Kopi Susu Gula Jawa dingin Kopi Bangsa"
+              />
+              <div class="card-body d-flex flex-column gap-2">
+                <span class="badge text-bg-warning align-self-start">
+                  Terlaris • Siap Minum
+                </span>
+                <h3 class="h5 card-title mb-0">Es Kopi Susu Gula Jawa</h3>
+                <p class="card-text text-body-secondary small mb-1">
+                  Perpaduan espresso lokal Pekalongan, susu segar creamy, dan
+                  gula jawa organik dingin yang pas di lidah.
+                </p>
+                <p class="price fw-bold mb-2">Rp20.000</p>
+                <div class="mt-auto">
+                  <a href="kontak.html" class="btn btn-primary w-100">
+                    <i class="bi bi-bag-check me-1" aria-hidden="true"></i>
+                    Pesan Es Kopi
+                  </a>
+                </div>
+              </div>
+            </div>
           </article>
-          <article class="product-card">
-            <h3>Cold Brew Aren</h3>
-            <p>Minuman kopi dingin dengan manis aren yang seimbang.</p>
-            <p class="price">Rp22.000</p>
+
+          <article class="col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-sm">
+              <img
+                src="assets/images/hero-es-kopi.jpg"
+                class="card-img-top product-card-image"
+                alt="Cold Brew Aren kemasan botol kaca 250 ml"
+              />
+              <div class="card-body d-flex flex-column gap-2">
+                <span class="badge text-bg-success align-self-start">
+                  Botol 250 ml • Siap Minum
+                </span>
+                <h3 class="h5 card-title mb-0">Cold Brew Aren</h3>
+                <p class="card-text text-body-secondary small mb-1">
+                  Ekstraksi kopi dingin selama 14 jam sehingga lebih ramah di
+                  lambung dengan sentuhan manis aren asli.
+                </p>
+                <p class="price fw-bold mb-2">Rp22.000</p>
+                <div class="mt-auto">
+                  <a href="kontak.html" class="btn btn-primary w-100">
+                    <i class="bi bi-bag-check me-1" aria-hidden="true"></i>
+                    Pesan Cold Brew
+                  </a>
+                </div>
+              </div>
+            </div>
           </article>
-          <article class="product-card">
-            <h3>Es Kopi Susu Gula Jawa</h3>
-            <p>Espresso lokal dengan susu segar dan gula jawa cair.</p>
-            <p class="price">Rp20.000</p>
+
+          <article class="col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-sm">
+              <img
+                src="assets/images/roti-kopi-gula-aren.jpg"
+                class="card-img-top product-card-image"
+                alt="Roti Kopi Gula Aren hangat pendamping es kopi"
+              />
+              <div class="card-body d-flex flex-column gap-2">
+                <span class="badge text-bg-secondary align-self-start">
+                  Teman Ngopi • Bakery
+                </span>
+                <h3 class="h5 card-title mb-0">Roti Kopi Gula Aren</h3>
+                <p class="card-text text-body-secondary small mb-1">
+                  Roti panggang lembut berlapis krim kopi renyah di luar dan
+                  lelehan gula aren hangat di bagian dalam.
+                </p>
+                <p class="price fw-bold mb-2">Rp18.000</p>
+                <div class="mt-auto">
+                  <a href="kontak.html" class="btn btn-primary w-100">
+                    <i class="bi bi-bag-check me-1" aria-hidden="true"></i>
+                    Pesan Paket Ngopi
+                  </a>
+                </div>
+              </div>
+            </div>
           </article>
         </div>
       </section>
 
-      <section class="business-info" aria-labelledby="info-title">
-        <h2 id="info-title">Mampir ke Kedai</h2>
-        <p><strong>Jam buka:</strong> Senin-Sabtu, 08.00-21.00 WIB</p>
-        <p><strong>Lokasi:</strong> Jl. Hayam Wuruk No. 12, Pekalongan</p>
-      </section>
-
-      <section id="kontak-singkat" class="contact-info" aria-labelledby="kontak-title">
-        <h2 id="kontak-title">Kontak Singkat</h2>
-        <address>
-          Jl. Hayam Wuruk No. 12, Pekalongan<br />
-          Layanan: Senin-Sabtu, 08.00-21.00 WIB
-        </address>
-        <p>
-          Pesan melalui
-          <a href="https://wa.me/62895380108669">WhatsApp Kopi Bangsa</a>
-          atau kirim email ke
-          <a href="mailto:mikasan2910@gmail.com">mikasan2910@gmail.com</a>.
-        </p>
+      <section class="p-4 p-md-5 rounded-4 bg-white border shadow-sm">
+        <div class="row align-items-center g-4">
+          <div class="col-md-8">
+            <span class="badge text-bg-warning mb-2">Promo Pelanggan Baru</span>
+            <h2 class="h4 fw-bold mb-2">
+              Hemat 15% untuk Pemesanan Pertama Es Kopi &amp; Paket Seduh!
+            </h2>
+            <p class="text-body-secondary mb-0">
+              Gunakan kode <strong>NGOPIBARENG15</strong> saat memesan lewat
+              halaman kontak atau WhatsApp. Berlaku untuk pembelian minimal 2
+              botol es kopi atau 1 paket bundling.
+            </p>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <a
+              href="kontak.html"
+              class="btn btn-primary btn-lg w-100 w-md-auto"
+            >
+              Klaim Promo Sekarang
+            </a>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Kopi Bangsa. Data pada halaman ini bersifat dummy.</p>
+      <p>
+        &copy; 2026 Kopi Bangsa Pekalongan. Menghadirkan Kopi Lokal Terbaik
+        untuk Indonesia.
+      </p>
     </footer>
-    <script src="js/script.js" defer></script>
-    <script src="js/nav.js" defer></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
   </body>
 </html>

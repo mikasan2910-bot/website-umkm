@@ -3,186 +3,433 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kontak Kopi Bangsa - Website UMKM</title>
+    <title>Kontak &amp; Pemesanan - Kopi Bangsa Pekalongan</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/form.js" defer></script>
-    <script src="js/newsletter.js" defer></script>
-    <script src="js/nav.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    <header class="site-header">
-      <nav class="nav" aria-label="Navigasi utama">
-        <a class="brand" href="index.html">Kopi Bangsa</a>
-        <button class="nav-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Buka menu navigasi">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul class="nav-links" id="site-menu">
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a href="produk.html">Produk</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a aria-current="page" href="kontak.html">Kontak</a></li>
-        </ul>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg bg-body-tertiary border-bottom"
+        aria-label="Navigasi utama"
+      >
+        <div class="container-fluid px-lg-4">
+          <a class="navbar-brand fw-bold" href="index.html">Kopi Bangsa</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarKopiBangsa"
+            aria-controls="navbarKopiBangsa"
+            aria-expanded="false"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarKopiBangsa">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="tentang.html">Tentang Kami</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="produk.html">Produk</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeri.html">Galeri</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="kontak.html"
+                >
+                  Kontak
+                </a>
+              </li>
+            </ul>
+            <a
+              href="https://wa.me/6285700002026?text=Halo%20Kopi%20Bangsa,%20saya%20ingin%20memesan%20produk."
+              target="_blank"
+              rel="noopener"
+              class="btn btn-success"
+            >
+              <i class="bi bi-whatsapp me-1" aria-hidden="true"></i> Chat
+              WhatsApp
+            </a>
+          </div>
+        </div>
       </nav>
     </header>
-    <main id="konten" class="page">
-      <h1>Kontak Kopi Bangsa</h1>
-      <p>Silakan kirim pertanyaan tentang produk, pesanan, atau kerja sama.</p>
 
-      <form id="form-kontak" action="#" method="post" novalidate>
-        <div id="ringkasan-error" class="error-summary" role="alert" hidden></div>
-
-        <div class="field">
-          <label for="nama">Nama lengkap</label>
-          <input id="nama" name="nama" type="text" autocomplete="name" required minlength="3" aria-describedby="nama-error" />
-          <p id="nama-error" class="field-error" aria-live="polite"></p>
+    <main id="konten" class="page container py-5">
+      <section class="row align-items-center g-4 mb-5">
+        <div class="col-md-7">
+          <p class="eyebrow mb-1">Pemesanan &amp; Layanan Pelanggan</p>
+          <h1 class="display-6 fw-bold">Pesan Kopi Favoritmu Sekarang</h1>
+          <p class="lead text-body-secondary mb-0">
+            Siap melayani pesanan satuan, stok es kopi mingguan, hampers hadiah,
+            hingga paket ngopi acara kantor di Pekalongan dan seluruh Indonesia.
+          </p>
         </div>
-
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
-          <p id="email-error" class="field-error" aria-live="polite"></p>
-        </div>
-
-        <div class="field">
-          <label for="telepon">Nomor WhatsApp</label>
-          <input
-            id="telepon"
-            name="telepon"
-            type="tel"
-            autocomplete="tel"
-            pattern="^(\+62|62|0)8[1-9][0-9]{6,10}$"
-            aria-describedby="whatsapp-help telepon-error"
-            required
-          />
-          <p id="whatsapp-help">Cantumkan kode negara, misalnya +62, agar kami dapat menghubungi Anda.</p>
-          <p id="telepon-error" class="field-error" aria-live="polite"></p>
-        </div>
-
-        <div class="field">
-          <label for="paket">Paket yang diminati</label>
-          <select id="paket" name="paket" required aria-describedby="paket-error">
-            <option value="">Pilih paket</option>
-            <option value="rumahan">Paket rumahan</option>
-            <option value="kantor">Paket kantor</option>
-            <option value="reseller">Paket reseller</option>
-          </select>
-          <p id="paket-error" class="field-error" aria-live="polite"></p>
-        </div>
-
-        <fieldset>
-          <legend>Topik pertanyaan</legend>
-          <input id="topik-1" type="radio" name="topik" value="produk" required />
-          <label for="topik-1">Informasi produk</label>
-          <input id="topik-pesanan" type="radio" name="topik" value="pesanan" />
-          <label for="topik-pesanan">Status pesanan</label>
-          <input id="topik-kerja-sama" type="radio" name="topik" value="kerja-sama" />
-          <label for="topik-kerja-sama">Kerja sama</label>
-          <p id="topik-error" class="field-error" aria-live="polite"></p>
-        </fieldset>
-
-        <fieldset class="time-options">
-          <legend>Waktu yang nyaman untuk dihubungi</legend>
-          <div class="time-option-list">
-            <label class="time-option" for="waktu-pagi">
-              <input id="waktu-pagi" type="radio" name="waktu-kontak" value="pagi" required />
-              <span class="time-option-copy"><strong>Pagi</strong><small>08.00-12.00</small></span>
-            </label>
-            <label class="time-option" for="waktu-siang">
-              <input id="waktu-siang" type="radio" name="waktu-kontak" value="siang" />
-              <span class="time-option-copy"><strong>Siang</strong><small>12.00-17.00</small></span>
-            </label>
-            <label class="time-option" for="waktu-sore">
-              <input id="waktu-sore" type="radio" name="waktu-kontak" value="sore" />
-              <span class="time-option-copy"><strong>Sore</strong><small>17.00-21.00</small></span>
-            </label>
+        <div class="col-md-5">
+          <div class="p-4 rounded-4 bg-white border border-success shadow-sm">
+            <span class="badge text-bg-warning mb-2"
+              >Voucher Pembeli Pertama</span
+            >
+            <h2 class="h5 fw-bold mb-1">Kode Promo: NGOPIBARENG15</h2>
+            <p class="small text-body-secondary mb-3">
+              Dapatkan potongan <strong>15%</strong> + gratis stiker eksklusif
+              Kopi Bangsa untuk pemesanan hari ini.
+            </p>
+            <a
+              href="https://wa.me/6285700002026?text=Halo%20Kopi%20Bangsa,%20saya%20mau%20klaim%20promo%20NGOPIBARENG15%20untuk%20pesan%20kopi."
+              target="_blank"
+              rel="noopener"
+              class="btn btn-success w-100"
+            >
+              <i class="bi bi-whatsapp me-1" aria-hidden="true"></i> Pesan Cepat
+              via WhatsApp
+            </a>
           </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Channel kontak pilihan</legend>
-          <input id="channel-wa" type="radio" name="channel" value="whatsapp" />
-          <label for="channel-wa">WhatsApp</label>
-          <input id="channel-email" type="radio" name="channel" value="email" />
-          <label for="channel-email">Email</label>
-          <input id="channel-telepon" type="radio" name="channel" value="telepon" />
-          <label for="channel-telepon">Telepon</label>
-        </fieldset>
-
-        <div class="field">
-          <label for="pesan">Pesan</label>
-          <textarea id="pesan" name="pesan" rows="5" required minlength="10" aria-describedby="hitung-pesan pesan-error"></textarea>
-          <p id="hitung-pesan" class="char-count">0 karakter (minimal 10)</p>
-          <p id="pesan-error" class="field-error" aria-live="polite"></p>
         </div>
-
-        <div class="field field-check">
-          <input id="setuju" name="setuju" type="checkbox" required aria-describedby="setuju-error" />
-          <label for="setuju">Saya menyetujui data ini digunakan untuk keperluan balasan pesan.</label>
-          <p id="setuju-error" class="field-error" aria-live="polite"></p>
-        </div>
-
-        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
-
-        <div class="form-actions">
-          <button type="submit">Tampilkan Preview</button>
-          <button type="reset" class="button-secondary">Reset</button>
-          <button id="simpan-preferensi" type="button" class="button-secondary">Simpan Preferensi</button>
-          <button id="hapus-preferensi" type="button" class="button-secondary">Hapus Preferensi</button>
-        </div>
-
-        <p id="status-preferensi" class="form-feedback" aria-live="polite"></p>
-      </form>
-
-      <section aria-labelledby="preview-title">
-        <h2 id="preview-title">Preview Data</h2>
-        <pre id="preview-form" aria-live="polite">Data form akan muncul setelah tombol dikirim.</pre>
-
-        <h3>Preferensi Tersimpan</h3>
-        <pre id="json-preferensi" aria-live="polite">Belum ada data tersimpan.</pre>
       </section>
 
-      <section aria-labelledby="newsletter-title">
-        <h2 id="newsletter-title">Berlangganan Kabar</h2>
-        <form id="form-newsletter" action="#" method="post" novalidate>
-          <fieldset>
-            <legend>Minat informasi</legend>
-            <input id="minat-promo" type="checkbox" name="minat" value="promo" />
-            <label for="minat-promo">Promo dan diskon</label>
-            <input id="minat-produk" type="checkbox" name="minat" value="produk-baru" />
-            <label for="minat-produk">Produk baru</label>
-            <input id="minat-acara" type="checkbox" name="minat" value="acara" />
-            <label for="minat-acara">Acara dan workshop</label>
-            <p id="minat-error" class="field-error" aria-live="polite"></p>
-          </fieldset>
+      <div class="row g-4 mb-5">
+        <div class="col-lg-5">
+          <section
+            class="contact-info h-100 mb-4"
+            aria-labelledby="info-kedai-title"
+          >
+            <h2 id="info-kedai-title" class="h4 fw-bold mb-3">
+              Kedai &amp; Roastery Kopi Bangsa
+            </h2>
+            <address class="mb-3">
+              <p class="mb-2">
+                <i
+                  class="bi bi-geo-alt-fill text-success me-2"
+                  aria-hidden="true"
+                ></i>
+                <strong>Alamat:</strong> Jl. Kusuma Bangsa No. 14, Kel. Kraton,
+                Kec. Pekalongan Utara, Kota Pekalongan, Jawa Tengah
+              </p>
+              <p class="mb-2">
+                <i
+                  class="bi bi-clock-fill text-success me-2"
+                  aria-hidden="true"
+                ></i>
+                <strong>Jam Buka:</strong> Setiap Hari, 08.00 – 22.00 WIB
+              </p>
+              <p class="mb-2">
+                <i
+                  class="bi bi-whatsapp text-success me-2"
+                  aria-hidden="true"
+                ></i>
+                <strong>WhatsApp Admin:</strong> +62 857-0000-2026 (Respon &lt;
+                10 menit)
+              </p>
+              <p class="mb-0">
+                <i
+                  class="bi bi-instagram text-success me-2"
+                  aria-hidden="true"
+                ></i>
+                <strong>Instagram:</strong> @kopibangsa.pekalongan
+              </p>
+            </address>
 
-          <div class="field">
-            <label for="frekuensi">Frekuensi pengiriman</label>
-            <select id="frekuensi" name="frekuensi" aria-describedby="frekuensi-error">
-              <option value="">Pilih frekuensi</option>
-              <option value="mingguan">Mingguan</option>
-              <option value="bulanan">Bulanan</option>
-            </select>
-            <p id="frekuensi-error" class="field-error" aria-live="polite"></p>
-          </div>
+            <hr />
 
-          <div class="form-actions">
-            <button type="submit">Simpan Langganan</button>
-            <button id="hapus-newsletter" type="button" class="button-secondary">Hapus Langganan</button>
-          </div>
+            <h3 class="h6 fw-bold mb-2">
+              Pilihan Pengiriman &amp; Pengambilan
+            </h3>
+            <ul class="small text-body-secondary ps-3 mb-3">
+              <li class="mb-1">
+                <strong>Ambil di Kedai (Gratis Ongkir):</strong> Siap diambil 15
+                menit setelah konfirmasi.
+              </li>
+              <li class="mb-1">
+                <strong>Kurir Instan Pekalongan:</strong> Diantar dingin dengan
+                ice gel untuk Es Kopi Susu &amp; Cold Brew.
+              </li>
+              <li>
+                <strong>Ekspedisi Luar Kota:</strong> Pengiriman biji/bubuk kopi
+                &amp; paket V60 ke seluruh Indonesia.
+              </li>
+            </ul>
 
-          <p id="status-newsletter" class="form-feedback" aria-live="polite"></p>
-        </form>
+            <div class="p-3 rounded-3 bg-light border">
+              <p class="small fw-bold mb-1">
+                <i
+                  class="bi bi-star-fill text-warning me-1"
+                  aria-hidden="true"
+                ></i>
+                Kata Pelanggan Kami
+              </p>
+              <p class="small fst-italic text-body-secondary mb-1">
+                “Es Kopi Susu Gula Jawa dan Roti Kopi Gula Aren-nya selalu jadi
+                penyelamat pas nugas kelompok. Harganya ramah mahasiswa!”
+              </p>
+              <p class="small fw-semibold mb-0">
+                — Dinda, Mahasiswa Pekalongan
+              </p>
+            </div>
+          </section>
+        </div>
 
-        <h3>Data Newsletter Tersimpan</h3>
-        <pre id="json-newsletter" aria-live="polite">Belum ada data tersimpan.</pre>
-      </section>
+        <div class="col-lg-7">
+          <form id="order-form" novalidate>
+            <h2 class="h4 fw-bold mb-1">Formulir Pemesanan &amp; Konsultasi</h2>
+            <p class="small text-body-secondary mb-3">
+              Isi detail pesanan di bawah ini untuk melihat ringkasan harga dan
+              mengirimkannya langsung ke admin.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="field mb-0">
+                  <label for="nama-pemesan">Nama Lengkap</label>
+                  <input
+                    id="nama-pemesan"
+                    name="nama"
+                    type="text"
+                    placeholder="Contoh: Mikail Sani"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="field mb-0">
+                  <label for="wa-pemesan">Nomor WhatsApp</label>
+                  <input
+                    id="wa-pemesan"
+                    name="whatsapp"
+                    type="tel"
+                    placeholder="Contoh: 0857xxxxxxxx"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="col-md-8">
+                <div class="field mb-0">
+                  <label for="pilih-produk">Pilih Produk Utama</label>
+                  <select id="pilih-produk" name="produk" required>
+                    <option value="Es Kopi Susu Gula Jawa (Rp20.000)">
+                      Es Kopi Susu Gula Jawa — Rp20.000
+                    </option>
+                    <option value="Cold Brew Aren 250ml (Rp22.000)">
+                      Cold Brew Aren Botol 250ml — Rp22.000
+                    </option>
+                    <option value="Es Kopi Pandan Gula Aren (Rp23.000)">
+                      Es Kopi Pandan Gula Aren — Rp23.000
+                    </option>
+                    <option value="Kopi Tubruk Signature 250g (Rp45.000)">
+                      Kopi Tubruk Signature 250g — Rp45.000
+                    </option>
+                    <option value="Kopi Lereng Pekalongan 250g (Rp32.000)">
+                      Kopi Lereng Pekalongan 250g — Rp32.000
+                    </option>
+                    <option value="Arabika Gayo 250g (Rp85.000)">
+                      Arabika Gayo 250g — Rp85.000
+                    </option>
+                    <option value="Robusta Temanggung 250g (Rp65.000)">
+                      Robusta Temanggung 250g — Rp65.000
+                    </option>
+                    <option value="Roti Kopi Gula Aren (Rp18.000)">
+                      Roti Kopi Gula Aren — Rp18.000
+                    </option>
+                    <option value="Brownies Panggang Espresso (Rp24.000)">
+                      Brownies Panggang Espresso — Rp24.000
+                    </option>
+                    <option value="Paket Seduh Rumahan V60 (Rp125.000)">
+                      Paket Seduh Rumahan V60 — Rp125.000
+                    </option>
+                    <option
+                      value="Paket Kantor & Nongkrong 1L + 5 Roti (Rp145.000)"
+                    >
+                      Paket Kantor &amp; Nongkrong (1L + 5 Roti) — Rp145.000
+                    </option>
+                    <option
+                      value="Paket Tester Pelanggan Baru 3x100g (Rp55.000)"
+                    >
+                      Paket Tester Pelanggan Baru (3x100g) — Rp55.000
+                    </option>
+                    <option value="V60 Dripper & Kertas Saring (Rp48.000)">
+                      V60 Dripper &amp; Kertas Saring — Rp48.000
+                    </option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="field mb-0">
+                  <label for="jumlah-pesan">Jumlah</label>
+                  <input
+                    id="jumlah-pesan"
+                    name="jumlah"
+                    type="number"
+                    min="1"
+                    max="100"
+                    value="2"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="field mb-0">
+                  <label for="gilingan-kopi"
+                    >Pilihan Penyajian / Gilingan</label
+                  >
+                  <select id="gilingan-kopi" name="gilingan">
+                    <option value="Siap Minum Dingin (Es)">
+                      Siap Minum Dingin (Es)
+                    </option>
+                    <option value="Tanpa Es (Botol Kulkas)">
+                      Tanpa Es (Botol Kulkas)
+                    </option>
+                    <option value="Giling Halus (Tubruk)">
+                      Giling Halus (Tubruk)
+                    </option>
+                    <option value="Giling Medium (V60 / Filter)">
+                      Giling Medium (V60 / Filter)
+                    </option>
+                    <option value="Biji Utuh (Whole Bean)">
+                      Biji Utuh (Whole Bean)
+                    </option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="field mb-0">
+                  <label for="metode-kirim">Metode Pengambilan</label>
+                  <select id="metode-kirim" name="pengiriman">
+                    <option value="Ambil Langsung di Kedai">
+                      Ambil Langsung di Kedai
+                    </option>
+                    <option value="Kurir Instan Area Pekalongan">
+                      Kurir Instan Area Pekalongan
+                    </option>
+                    <option value="Ekspedisi Luar Kota">
+                      Ekspedisi Luar Kota
+                    </option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="field mb-0">
+                  <label for="catatan-order"
+                    >Catatan Tambahan / Kode Voucher</label
+                  >
+                  <textarea
+                    id="catatan-order"
+                    name="catatan"
+                    rows="3"
+                    placeholder="Contoh: Pakai voucher NGOPIBARENG15, tingkat kemanisan normal, kirim jam 4 sore..."
+                  >
+Pakai kode voucher NGOPIBARENG15</textarea
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions mt-4">
+              <button type="submit" class="btn btn-primary">
+                <i class="bi bi-check2-circle me-1" aria-hidden="true"></i> Buat
+                Ringkasan Pesanan
+              </button>
+              <button type="reset" class="button-secondary">Reset Form</button>
+            </div>
+
+            <div id="order-result" class="mt-4 d-none">
+              <h3 class="h6 fw-bold text-success mb-2">
+                Ringkasan Pesanan Siap Kirim:
+              </h3>
+              <pre id="preview-form" class="status-success mb-3"></pre>
+              <a
+                id="wa-direct-link"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-success w-100"
+              >
+                <i class="bi bi-whatsapp me-1" aria-hidden="true"></i> Lanjutkan
+                Kirim Pesanan ke WhatsApp Admin
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
     </main>
+
     <footer class="site-footer">
-      <p>&copy; 2026 Kopi Bangsa. Data pada halaman ini bersifat dummy.</p>
+      <p>
+        &copy; 2026 Kopi Bangsa Pekalongan. Menghadirkan Kopi Lokal Terbaik
+        untuk Indonesia.
+      </p>
     </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const orderForm = document.getElementById("order-form");
+        const orderResult = document.getElementById("order-result");
+        const previewForm = document.getElementById("preview-form");
+        const waDirectLink = document.getElementById("wa-direct-link");
+
+        if (orderForm) {
+          orderForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const nama = document.getElementById("nama-pemesan").value.trim();
+            const wa = document.getElementById("wa-pemesan").value.trim();
+            const produk = document.getElementById("pilih-produk").value;
+            const jumlah = document.getElementById("jumlah-pesan").value;
+            const gilingan = document.getElementById("gilingan-kopi").value;
+            const pengiriman = document.getElementById("metode-kirim").value;
+            const catatan = document
+              .getElementById("catatan-order")
+              .value.trim();
+
+            if (!nama || !wa) {
+              alert(
+                "Silakan isi Nama Lengkap dan Nomor WhatsApp terlebih dahulu.",
+              );
+              return;
+            }
+
+            const ringkasan = [
+              `Halo Kopi Bangsa, saya ingin memesan:`,
+              `• Nama: ${nama}`,
+              `• No. WhatsApp: ${wa}`,
+              `• Produk: ${produk}`,
+              `• Jumlah: ${jumlah} item`,
+              `• Penyajian/Gilingan: ${gilingan}`,
+              `• Pengambilan: ${pengiriman}`,
+              `• Catatan: ${catatan || "-"}`,
+            ].join("\n");
+
+            previewForm.textContent = ringkasan;
+            waDirectLink.href = `https://wa.me/6285700002026?text=${encodeURIComponent(ringkasan)}`;
+            orderResult.classList.remove("d-none");
+          });
+        }
+      });
+    </script>
   </body>
 </html>

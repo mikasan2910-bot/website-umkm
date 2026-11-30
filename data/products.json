@@ -1,49 +1,134 @@
 [
   {
+    "id": "es-kopi-susu-gula-jawa",
+    "name": "Es Kopi Susu Gula Jawa",
+    "category": "Minuman",
+    "price": 20000,
+    "stock": 25,
+    "featured": true,
+    "description": "Perpaduan espresso lokal Pekalongan, susu segar creamy, dan gula jawa organik siap minum.",
+    "image": "assets/images/es-kopi-susu.jpg"
+  },
+  {
+    "id": "cold-brew-aren",
+    "name": "Cold Brew Aren (Botol 250 ml)",
+    "category": "Minuman",
+    "price": 22000,
+    "stock": 18,
+    "featured": true,
+    "description": "Kopi seduh dingin selama 14 jam dengan manis gula aren alami dalam botol praktis siap bawa.",
+    "image": "assets/images/hero-es-kopi.jpg"
+  },
+  {
+    "id": "es-kopi-pandan-gula-aren",
+    "name": "Es Kopi Pandan Gula Aren",
+    "category": "Minuman",
+    "price": 23000,
+    "stock": 15,
+    "featured": true,
+    "description": "Es kopi susu segar dengan ekstrak daun pandan wangi dan sirup gula aren khas pesisir.",
+    "image": "assets/images/es-kopi-pandan.jpg"
+  },
+  {
+    "id": "kopi-tubruk-signature",
+    "name": "Kopi Tubruk Signature (250g)",
+    "category": "Kopi",
+    "price": 45000,
+    "stock": 14,
+    "featured": true,
+    "description": "Racikan bubuk kopi halus beraroma cokelat pekat dengan ampas cepat turun, favorit seduh harian.",
+    "image": "assets/images/kopi-tubruk-signature.jpg"
+  },
+  {
+    "id": "kopi-lereng-pekalongan",
+    "name": "Kopi Lereng Pekalongan (250g)",
+    "category": "Kopi",
+    "price": 32000,
+    "stock": 12,
+    "featured": true,
+    "description": "Kopi arabika-robusta pilihan dari kebun Petungkriyono dan Jolotigo Pekalongan untuk seduhan harian.",
+    "image": "assets/images/kopi-tubruk-lereng.jpg"
+  },
+  {
     "id": "arabika-gayo",
-    "name": "Arabika Gayo",
+    "name": "Arabika Gayo (250g)",
     "category": "Kopi",
     "price": 85000,
     "stock": 12,
     "featured": true,
-    "description": "Aroma floral dan rasa seimbang."
+    "description": "Single origin Aceh Gayo dengan aroma floral lembut, keasaman segar, dan rasa akhir bersih.",
+    "image": "assets/images/arabika-gayo.jpg"
   },
   {
     "id": "robusta-temanggung",
-    "name": "Robusta Temanggung",
+    "name": "Robusta Temanggung (250g)",
     "category": "Kopi",
     "price": 65000,
-    "stock": 4,
+    "stock": 9,
     "featured": false,
-    "description": "Body kuat dengan sentuhan cokelat."
-  },
-  {
-    "id": "paket-seduh",
-    "name": "Paket Seduh",
-    "category": "Bundling",
-    "price": 125000,
-    "stock": 0,
-    "featured": true,
-    "description": "Paket kopi dan alat seduh rumahan.",
-    "discountPercent": 10
-  },
-  {
-    "id": "kopi-lereng-pekalongan",
-    "name": "Kopi Lereng Pekalongan",
-    "category": "Kopi",
-    "price": 32000,
-    "stock": 8,
-    "featured": false,
-    "description": "Kopi lokal untuk seduhan harian."
+    "description": "Biji robusta lereng Sindoro-Sumbing dengan body tebal, crema melimpah, dan sentuhan dark chocolate.",
+    "image": "assets/images/robusta-temanggung.jpg"
   },
   {
     "id": "roti-kopi-gula-aren",
     "name": "Roti Kopi Gula Aren",
     "category": "Makanan",
     "price": 18000,
+    "stock": 10,
+    "featured": true,
+    "description": "Roti panggang hangat dengan lapisan renyah aroma kopi dan lelehan gula aren legit di dalamnya.",
+    "image": "assets/images/roti-kopi-gula-aren.jpg"
+  },
+  {
+    "id": "brownies-panggang-espresso",
+    "name": "Brownies Panggang Espresso",
+    "category": "Makanan",
+    "price": 24000,
+    "stock": 8,
+    "featured": false,
+    "description": "Fudgy brownies cokelat pekat yang dipanggang dengan seduhan espresso murni Kopi Bangsa.",
+    "image": "assets/images/brownies-espresso.jpg"
+  },
+  {
+    "id": "paket-seduh-rumahan",
+    "name": "Paket Seduh Rumahan",
+    "category": "Bundling",
+    "price": 125000,
+    "stock": 7,
+    "featured": true,
+    "description": "Paket lengkap 250g Kopi Lereng Pekalongan, dripper V60, kertas saring, dan sendok takar.",
+    "discountPercent": 10,
+    "image": "assets/images/paket-seduh-v60.jpg"
+  },
+  {
+    "id": "paket-kantor-mingguan",
+    "name": "Paket Kantor & Nongkrong (1L + 5 Roti)",
+    "category": "Bundling",
+    "price": 145000,
     "stock": 6,
     "featured": false,
-    "description": "Roti lembut dengan aroma kopi dan isian gula aren.",
-    "image": "assets/images/roti-kopi-gula-aren.jpg"
+    "description": "1 botol besar 1 liter Es Kopi Susu Gula Jawa ditambah 5 buah Roti Kopi Gula Aren hangat.",
+    "discountPercent": 12,
+    "image": "assets/images/paket-kantor-nongkrong.jpg"
+  },
+  {
+    "id": "paket-tester-pelanggan-baru",
+    "name": "Paket Tester Pelanggan Baru (3x100g)",
+    "category": "Bundling",
+    "price": 55000,
+    "stock": 15,
+    "featured": false,
+    "description": "Tiga kemasan 100g (Kopi Lereng Pekalongan, Arabika Gayo, dan Robusta Temanggung) untuk mencoba rasa favoritmu.",
+    "image": "assets/images/paket-tester.jpg"
+  },
+  {
+    "id": "v60-dripper-filter",
+    "name": "V60 Dripper & Kertas Saring (40 Lembar)",
+    "category": "Aksesori",
+    "price": 48000,
+    "stock": 11,
+    "featured": false,
+    "description": "Alat seduh manual V60 ukuran 01-02 beserta 40 lembar kertas saring siap pakai di rumah.",
+    "image": "assets/images/v60-dripper-filter.jpg"
   }
 ]
