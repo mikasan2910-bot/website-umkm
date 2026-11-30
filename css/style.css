@@ -523,6 +523,7 @@ a:focus-visible {
     min-height: 2.6rem;
     display: -webkit-box;
     -webkit-line-clamp: 2;
+    line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
@@ -531,6 +532,7 @@ a:focus-visible {
     min-height: 3.9rem;
     display: -webkit-box;
     -webkit-line-clamp: 3;
+    line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
