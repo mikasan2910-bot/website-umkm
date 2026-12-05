@@ -194,33 +194,57 @@
             Produk unggulan akan muncul setelah data dimuat.
           </p>
         </div>
+
         <div
-          class="filter-group d-flex flex-wrap gap-2 mb-4"
-          role="group"
-          aria-label="Filter kategori produk"
+          class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4"
         >
-          <button
-            type="button"
-            class="filter-btn is-active"
-            data-filter="Semua"
+          <div
+            class="filter-group d-flex flex-wrap gap-2"
+            role="group"
+            aria-label="Filter kategori produk"
           >
-            Semua
-          </button>
-          <button type="button" class="filter-btn" data-filter="Minuman">
-            Minuman
-          </button>
-          <button type="button" class="filter-btn" data-filter="Kopi">
-            Kopi
-          </button>
-          <button type="button" class="filter-btn" data-filter="Makanan">
-            Makanan
-          </button>
-          <button type="button" class="filter-btn" data-filter="Bundling">
-            Bundling
-          </button>
-          <button type="button" class="filter-btn" data-filter="Aksesori">
-            Aksesori
-          </button>
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-filter="Semua"
+            >
+              Semua
+            </button>
+            <button type="button" class="filter-btn" data-filter="Minuman">
+              Minuman
+            </button>
+            <button type="button" class="filter-btn" data-filter="Kopi">
+              Kopi
+            </button>
+            <button type="button" class="filter-btn" data-filter="Makanan">
+              Makanan
+            </button>
+            <button type="button" class="filter-btn" data-filter="Bundling">
+              Bundling
+            </button>
+            <button type="button" class="filter-btn" data-filter="Aksesori">
+              Aksesori
+            </button>
+          </div>
+
+          <div class="d-flex align-items-center gap-2">
+            <label
+              for="sort-products"
+              class="form-label mb-0 small fw-semibold text-nowrap"
+            >
+              Urutkan:
+            </label>
+            <select
+              id="sort-products"
+              class="form-select form-select-sm"
+              style="width: auto"
+            >
+              <option value="default">Rekomendasi</option>
+              <option value="harga-asc">Harga Terendah</option>
+              <option value="harga-desc">Harga Tertinggi</option>
+              <option value="nama-asc">Nama (A – Z)</option>
+            </select>
+          </div>
         </div>
 
         <div id="produk-dinamis" class="js-product-grid row g-4"></div>

@@ -1,4 +1,5 @@
 const DATA_URL = "data/products.json";
+const STORAGE_KEY = "kopibangsa_catalog_prefs_v1";
 
 const catalogStatus = document.querySelector("#catalog-status");
 const produkGrid = document.querySelector("#produk-dinamis");
@@ -8,10 +9,48 @@ const tombolFilter = document.querySelectorAll("[data-filter]");
 const navFilterLinks = document.querySelectorAll("[data-nav-filter]");
 const navSearchForm = document.querySelector("#nav-search-form");
 const navSearchInput = document.querySelector("#nav-search-input");
+const sortSelect = document.querySelector("#sort-products");
 
 let products = [];
 let activeCategory = "Semua";
+let activeSort = "default";
 let searchQuery = "";
+
+function loadPreferences() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return { category: "Semua", sort: "default" };
+    const parsed = JSON.parse(raw);
+    if (typeof parsed !== "object" || parsed === null) {
+      return { category: "Semua", sort: "default" };
+    }
+    return {
+      category: typeof parsed.category === "string" ? parsed.category : "Semua",
+      sort: typeof parsed.sort === "string" ? parsed.sort : "default",
+    };
+  } catch (err) {
+    console.warn(
+      "Data preferensi localStorage tidak valid, reset ke default:",
+      err,
+    );
+    localStorage.removeItem(STORAGE_KEY);
+    return { category: "Semua", sort: "default" };
+  }
+}
+
+function savePreferences() {
+  try {
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        category: activeCategory,
+        sort: activeSort,
+      }),
+    );
+  } catch (err) {
+    console.warn("Gagal menyimpan preferensi ke localStorage:", err);
+  }
+}
 
 function setStatus(state, message) {
   if (!catalogStatus) return;
@@ -109,7 +148,9 @@ function createProductCard(product) {
 
   const link = document.createElement("a");
   link.className = "btn btn-primary w-100";
-  link.href = "kontak.html";
+  link.href = product.id
+    ? `kontak.html?produk=${encodeURIComponent(product.id)}`
+    : "kontak.html";
   link.innerHTML =
     '<i class="bi bi-bag-check me-1" aria-hidden="true"></i> Pesan Produk';
 
@@ -170,16 +211,42 @@ function applyFilter(category) {
     return matchCategory && matchSearch;
   });
 
-  renderProducts(filtered);
+  const sorted = [...filtered];
+  if (activeSort === "harga-asc") {
+    sorted.sort((a, b) => a.price - b.price);
+  } else if (activeSort === "harga-desc") {
+    sorted.sort((a, b) => b.price - a.price);
+  } else if (activeSort === "nama-asc") {
+    sorted.sort((a, b) => a.name.localeCompare(b.name, "id"));
+  }
 
-  if (filtered.length > 0) {
-    setStatus("success", `${filtered.length} produk berhasil dimuat.`);
+  savePreferences();
+  renderProducts(sorted);
+
+  if (sorted.length > 0) {
+    setStatus("success", `${sorted.length} produk berhasil dimuat.`);
   }
 }
 
 async function loadProducts() {
   try {
     setStatus("loading", "Memuat data produk...");
+
+    const savedPrefs = loadPreferences();
+    const urlParams = new URLSearchParams(window.location.search);
+    const paramCategory = urlParams.get("kategori");
+    const paramQuery = urlParams.get("q");
+
+    activeCategory = paramCategory || savedPrefs.category;
+    activeSort = savedPrefs.sort;
+    if (paramQuery) {
+      searchQuery = paramQuery;
+      if (navSearchInput) navSearchInput.value = paramQuery;
+    }
+    if (sortSelect) {
+      sortSelect.value = activeSort;
+    }
+
     const response = await fetch(DATA_URL);
 
     if (!response.ok) {
@@ -193,9 +260,9 @@ async function loadProducts() {
 
     products = data;
     renderFeatured(products);
-    applyFilter("Semua");
+    applyFilter(activeCategory);
 
-    if (products.length > 0) {
+    if (products.length > 0 && produkGrid.children.length > 0) {
       setStatus("success", `${products.length} produk berhasil dimuat.`);
     }
   } catch (error) {
@@ -219,6 +286,13 @@ navFilterLinks.forEach((link) => {
     applyFilter(event.currentTarget.dataset.navFilter ?? "Semua");
   });
 });
+
+if (sortSelect) {
+  sortSelect.addEventListener("change", (event) => {
+    activeSort = event.target.value;
+    applyFilter(activeCategory);
+  });
+}
 
 if (navSearchForm && navSearchInput) {
   navSearchForm.addEventListener("submit", (event) => {
