@@ -35,4 +35,4 @@ Proyek akhir ini melanjutkan fondasi dari praktikum P01–P08 pada repository ya
 ## 6. Publikasi & Bukti Git
 - **Repository GitHub:** https://github.com/mikasan2910-bot/website-umkm
 - **Live URL GitHub Pages:** https://mikasan2910-bot.github.io/website-umkm/
-- **Commit Hash Final:**(f8c9d6a)
+- **Commit Hash Final:**(ab46df5)
