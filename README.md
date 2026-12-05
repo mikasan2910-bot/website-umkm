@@ -33,4 +33,6 @@ Proyek akhir ini melanjutkan fondasi dari praktikum P01–P08 pada repository ya
 - **Sumber Library & Aset:** Bootstrap 5.3.8 & Bootstrap Icons 1.11.3 (CDN jsDelivr), serta dokumentasi foto produk dan suasana kedai milik proyek Kopi Bangsa pada folder `assets/images/`.
 
 ## 6. Publikasi & Bukti Git
-- **Repository GitHub:** `
+- **Repository GitHub:** https://github.com/mikasan2910-bot/website-umkm
+- **Live URL GitHub Pages:** https://mikasan2910-bot.github.io/website-umkm/
+- **Commit Hash Final:**(f8c9d6a)
