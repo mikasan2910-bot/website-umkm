@@ -536,3 +536,291 @@ a:focus-visible {
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
+
+/* ==========================================================================
+   FINAL ELEGANT, MINIMALIST & MOTION POLISH LAYER (Non-Destructive P01-P15)
+   ========================================================================== */
+
+:root {
+    --kb-bg: #faf8f5;
+    --kb-surface: #ffffff;
+    --kb-ink: #1f1b18;
+    --kb-muted: #6b625b;
+    --kb-accent: #2c4c3b;
+    --kb-accent-hover: #213a2d;
+    --kb-gold: #e9c46a;
+    --kb-border: rgba(31, 27, 24, 0.08);
+    --kb-shadow-sm: 0 4px 20px rgba(31, 27, 24, 0.04);
+    --kb-shadow-hover: 0 12px 28px rgba(31, 27, 24, 0.08);
+    --kb-radius: 14px;
+}
+
+@keyframes kbFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes kbPulseSoft {
+    0%, 100% {
+        opacity: 0.55;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+body {
+    background-color: var(--kb-bg);
+    color: var(--kb-ink);
+    letter-spacing: -0.01em;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .h1, .h2, .h3, .navbar-brand {
+    color: var(--kb-ink);
+    letter-spacing: -0.02em;
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    color: var(--kb-accent);
+}
+
+header .navbar {
+    background-color: rgba(250, 248, 245, 0.92) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--kb-border) !important;
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+    letter-spacing: -0.03em;
+}
+
+.navbar .nav-link {
+    font-size: 0.93rem;
+    color: var(--kb-muted);
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--kb-accent) !important;
+}
+
+.hero h1,
+.hero .display-4,
+.hero .display-5,
+.hero .display-6,
+section[class*="hero"] h1 {
+    color: #faf8f5;
+}
+
+.hero .eyebrow,
+section[class*="hero"] .eyebrow {
+    color: var(--kb-gold);
+}
+
+.hero p,
+.hero .lead,
+section[class*="hero"] p {
+    color: rgba(250, 248, 245, 0.9);
+}
+
+.hero .btn-outline-light,
+.hero .btn-outline-secondary,
+section[class*="hero"] .btn-outline-light {
+    color: #faf8f5;
+    border-color: rgba(250, 248, 245, 0.55);
+}
+
+.hero .btn-outline-light:hover,
+.hero .btn-outline-secondary:hover,
+section[class*="hero"] .btn-outline-light:hover {
+    background-color: #faf8f5;
+    color: var(--kb-ink);
+    border-color: #faf8f5;
+}
+
+main .card,
+main .product-card,
+main .gallery-card,
+main .accordion-item {
+    animation: kbFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.card,
+.product-card,
+.gallery-card {
+    background-color: var(--kb-surface);
+    border: 1px solid var(--kb-border) !important;
+    border-radius: var(--kb-radius) !important;
+    box-shadow: var(--kb-shadow-sm) !important;
+    overflow: hidden;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.28s ease;
+}
+
+.product-card:hover,
+.gallery-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--kb-shadow-hover) !important;
+    border-color: rgba(44, 76, 59, 0.22) !important;
+}
+
+.product-card-image,
+.gallery-card .card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .product-card-image,
+.gallery-card:hover .card-img-top {
+    transform: scale(1.03);
+}
+
+#catalog-status.loading {
+    animation: kbPulseSoft 1.4s ease-in-out infinite;
+}
+
+.btn,
+.filter-btn,
+.accordion-button {
+    transition: all 0.22s ease;
+}
+
+.btn:active,
+.filter-btn:active {
+    transform: scale(0.98);
+}
+
+.btn-primary {
+    background-color: var(--kb-accent);
+    border-color: var(--kb-accent);
+    border-radius: 10px;
+    font-weight: 500;
+    padding-block: 0.55rem;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--kb-accent-hover);
+    border-color: var(--kb-accent-hover);
+}
+
+.btn-outline-primary,
+.btn-outline-success {
+    color: var(--kb-accent);
+    border-color: rgba(44, 76, 59, 0.35);
+    border-radius: 10px;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-success:hover {
+    background-color: var(--kb-accent);
+    border-color: var(--kb-accent);
+    color: #ffffff;
+}
+
+.filter-btn {
+    background-color: var(--kb-surface);
+    color: var(--kb-muted);
+    border: 1px solid var(--kb-border);
+    border-radius: 999px;
+    padding: 0.42rem 1rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.filter-btn:hover {
+    border-color: var(--kb-accent);
+    color: var(--kb-accent);
+}
+
+.filter-btn.is-active {
+    background-color: var(--kb-accent);
+    border-color: var(--kb-accent);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(44, 76, 59, 0.18);
+}
+
+.form-control,
+.form-select {
+    background-color: var(--kb-surface);
+    border: 1px solid rgba(31, 27, 24, 0.14);
+    border-radius: 10px;
+    padding: 0.55rem 0.85rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--kb-accent);
+    box-shadow: 0 0 0 0.2rem rgba(44, 76, 59, 0.12);
+}
+
+.table {
+    --bs-table-bg: var(--kb-surface);
+    border-color: var(--kb-border);
+}
+
+.table thead th {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--kb-muted);
+    border-bottom: 1px solid rgba(31, 27, 24, 0.14);
+}
+
+.accordion-item {
+    background-color: var(--kb-surface);
+    border: 1px solid var(--kb-border);
+    border-radius: 12px !important;
+    margin-bottom: 0.65rem;
+    overflow: hidden;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: rgba(44, 76, 59, 0.06);
+    color: var(--kb-accent);
+    box-shadow: none;
+}
+
+.site-footer {
+    background-color: #181512;
+    color: rgba(255, 255, 255, 0.72);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.site-footer a {
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

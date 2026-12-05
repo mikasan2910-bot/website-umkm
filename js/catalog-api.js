@@ -29,10 +29,6 @@ function loadPreferences() {
       sort: typeof parsed.sort === "string" ? parsed.sort : "default",
     };
   } catch (err) {
-    console.warn(
-      "Data preferensi localStorage tidak valid, reset ke default:",
-      err,
-    );
     localStorage.removeItem(STORAGE_KEY);
     return { category: "Semua", sort: "default" };
   }
@@ -74,14 +70,14 @@ function createEmptyState(category = activeCategory) {
   col.className = "col-12";
 
   const box = document.createElement("div");
-  box.className = "empty-state";
+  box.className = "empty-state text-center p-4 rounded-4 bg-white border";
 
   const title = document.createElement("h3");
   title.className = "h5 fw-bold";
   title.textContent = "Produk belum tersedia";
 
   const desc = document.createElement("p");
-  desc.className = "mb-0 text-body-secondary";
+  desc.className = "mb-3 text-body-secondary";
   if (searchQuery) {
     desc.textContent = `Tidak ada produk yang cocok dengan pencarian "${searchQuery}".`;
   } else {
@@ -91,18 +87,31 @@ function createEmptyState(category = activeCategory) {
         : `Belum ada produk pada kategori "${category}". Silakan pilih kategori lain.`;
   }
 
-  box.append(title, desc);
+  const resetBtn = document.createElement("button");
+  resetBtn.type = "button";
+  resetBtn.className = "btn btn-outline-primary btn-sm";
+  resetBtn.textContent = "Tampilkan Semua Produk";
+  resetBtn.addEventListener("click", () => {
+    searchQuery = "";
+    activeSort = "default";
+    if (navSearchInput) navSearchInput.value = "";
+    if (sortSelect) sortSelect.value = "default";
+    applyFilter("Semua");
+  });
+
+  box.append(title, desc, resetBtn);
   col.append(box);
   return col;
 }
 
-function createProductCard(product) {
+function createProductCard(product, index = 0) {
   const col = document.createElement("article");
   col.className = "col-md-6 col-lg-4";
   col.dataset.category = product.category;
 
   const card = document.createElement("div");
   card.className = "card product-card h-100 shadow-sm";
+  card.style.animationDelay = `${Math.min(index * 45, 360)}ms`;
 
   if (product.image) {
     const img = document.createElement("img");
@@ -186,8 +195,8 @@ function renderProducts(items) {
     return;
   }
 
-  items.forEach((product) => {
-    produkGrid.append(createProductCard(product));
+  items.forEach((product, idx) => {
+    produkGrid.append(createProductCard(product, idx));
   });
 
   const labelPencarian = searchQuery ? `, Kata kunci: "${searchQuery}"` : "";
